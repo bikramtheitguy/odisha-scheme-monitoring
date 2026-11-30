@@ -9,8 +9,8 @@ Government departments send monitoring data in different shapes: the same place 
 This project practises that end to end for **6 departments, 19 schemes and 10 financial years (FY 2016-17 to FY 2025-26)**, at every level from **district → sub-division → block / urban local body (ULB) → beneficiary**:
 
 1. **Simulate** realistic departmental returns with known, planted problems, and an answer key (Python, standard library only).
-2. **Stage, reconcile and clean** them in SQL Server with numbered, re-runnable T-SQL (Transact-SQL) scripts.
-3. **Model and report** in Power BI: coverage, timeliness, reconciliation and data-quality pages *(in progress)*.
+2. **Stage, check and clean** them in SQL Server with numbered, re-runnable T-SQL (Transact-SQL) scripts: 14 data quality rules, scored against the answer key.
+3. **Model and report** in Power BI: coverage, timeliness, reconciliation and data-quality pages *(Phase 4)*.
 
 ### Why these departments and schemes
 
@@ -31,7 +31,7 @@ Scheme lineage handled in the data, for example: health assurance BSKY → GJAY 
 
 ## The data problems built in
 
-Every problem below is planted on purpose and listed row by row in `data/answer_key/90_answer_key.csv`, so each cleaning rule can be tested against a known answer.
+Every problem below is planted on purpose and listed row by row in `data/answer_key/90_answer_key.csv`, so each rule can be tested against a known answer.
 
 - **Geography**: district and ULB spellings differ by department (Khurda/Khordha, Jaypore/Jeypore); misspelt names not in the master; the same block name in several districts; a block and a ULB with the same name (Jeypore, Koraput, Kotpad); electricity reported by electrical circle instead of district; new ULBs also counted inside their parent block.
 - **Scheme status**: renamed and merged schemes; years before a scheme started, or after it ended, that should be blank but show 0.
@@ -41,85 +41,125 @@ Every problem below is planted on purpose and listed row by row in `data/answer_
 - **Timeliness and reconciliation**: late and missing returns; district totals that do not match the sum of their blocks and ULBs.
 - **Beneficiary level** (pilot district Koraput): the same person twice, payments after death, missing bank seeding, eligibility mismatches.
 
+## Results so far (Phase 1)
+
+**14 data quality rules** run with one command (`EXEC meta.usp_run_dq;`), and every flag is saved per run. Scored against the answer key (`sql/28_answer_key_score.sql`):
+
+| Measure | Result |
+|---|---|
+| Planted problem types in the two fact files | 27 (25 scored; 2 are series notes, not row errors) |
+| Types caught at least once | **25 of 25** |
+| Planted problems caught | **2,498 of 2,685 (93.0%)** |
+| Weakest areas (known limits) | Towns counted inside blocks 74% (small ones cannot be told apart from normal variation); drops in "as on 31 March" stocks 86%; repeated district returns 87% |
+
+The clean layer (`fact.scheme_achievement`) holds 45,760 returns, each tagged with its quality status: 44,294 Clean, 1,157 Warning, 309 Error. Nothing is deleted or silently corrected.
+
+**Koraput, Madhu Babu Pension Yojana, FY 2024-25.** The district return says **141,968** pensioners paid; the block and ULB rows add up to **251,819**. The gap is fully explained: two blocks sent provisional *and* revised figures (−14,605, removed by the latest-version rule); one block reported 105,750 instead of 10,575 (−95,175, flagged by the outlier rule with a modified z-score of 711.9); the last **71** is timing. The three places that appear twice (Koraput, Kotpad, Jeypore) are a block and a ULB with the same name, not duplicates.
+
 ## Progress
 
 - [x] Simulated dataset, answer key and validator
-- [x] **Steps 1-7**: database, staging of 11 files, first reconciliation, latest-version rule
-- [ ] Next rules: flag outliers, fix period and geography issues, map to the master lists, build clean `dim` / `fact` tables
-- [ ] Beneficiary registers (Koraput)
-- [ ] Power BI model and report (saved as a Power BI Project, PBIP)
-- [ ] Live report link
+- [x] **Phase 1, trusted numbers** (Steps 1-29): staging, governance registers, 14 data quality rules, saved runs and scorecard, encryption at rest, answer-key score, clean `dim` / `fact` layer
+- [ ] **Phase 2, controlled process**: submit / accept / approve workflow, roles and row-level security, audit log, nightly job
+- [ ] **Phase 3, scale and beneficiaries**: registers for all 30 districts, beneficiary checks, backup and restore drill
+- [ ] **Phase 4, report and reach**: Power BI report (saved as a Power BI Project, PBIP), public page with suppressed aggregates, live link
+
+## Documentation
+
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): layers, schemas, how a run works, mapping to GSBPM v5.1
+- [`docs/COMPLIANCE.md`](docs/COMPLIANCE.md): each control traced to Indian and Odisha requirements (DPDP Act and Rules, CERT-In, UIDAI, GIGW, Odisha State Data Policy 2026), with evidence and status
+- [`docs/DATA_README.md`](docs/DATA_README.md): data dictionary, scheme lineage, verification register
 
 ## SQL steps
 
-Run in order in SSMS (SQL Server Management Studio). Each file can be re-run safely and ends with checks, with the expected results written in its comments.
+Run in order in SSMS (SQL Server Management Studio). Each file can be re-run safely and ends with checks, with the expected results written in its comments. Gaps in the numbering (14, 26, 27) are steps that changed an earlier file or added documentation.
 
 | File | What it does | Expected check |
 |---|---|---|
-| `01_create_database_and_schemas.sql` | Creates the `OISS_Practice` database and the `stg`, `dim`, `fact` schemas | 3 schemas |
-| `02_stage_district.sql` | Stages the district master | 30 rows |
-| `03_stage_subdivision_block_ulb.sql` | Stages sub-divisions, blocks, ULBs | 57 / 314 / 118 |
-| `04_stage_other_masters.sql` | Stages aliases, schemes, scheme versions, reporting entities, circle-district bridge | 61 / 19 / 190 / 10 / 34 |
-| `05_stage_fact_local_annual.sql` | Stages block / ULB / circle / district returns as departments sent them | 46,137 rows |
-| `06_stage_district_return_and_reconcile.sql` | Stages district returns and runs the first reconciliation | 4,149 rows; Koraput gap explained |
-| `07_view_latest_version.sql` | View that keeps one latest version per unit and year | 45,946 rows (191 set aside) |
-
-### First finding: Koraput, Madhu Babu Pension Yojana, FY 2024-25
-
-The district return says **141,968** pensioners paid. The 20 block and ULB rows add up to **251,819**. The gap is fully explained:
-
-1. Two blocks sent both a provisional and a revised figure, and both were counted: **−14,605**.
-2. One block reported 105,750 instead of 10,575, an extra digit: **−95,175**.
-3. The last **71** is timing: the district total used the provisional figures.
-
-The three places that appear twice (Koraput, Kotpad, Jeypore) are a block and a ULB with the same name, not duplicates. So the geography key has to be district + level + name.
+| `01` | Creates the `OISS_Practice` database and the `stg`, `dim`, `fact` schemas | 3 schemas |
+| `02`-`05` | Stage the masters and the local returns as departments sent them | 30 districts; 314 blocks; 118 ULBs; 46,137 returns |
+| `06` | Stages district returns and runs the first reconciliation | 4,149 rows; Koraput gap explained |
+| `07` | Latest-version rule (DQ01) | 45,946 rows kept, 191 set aside |
+| `08` | Governance schemas `meta`, `wf`, `audit` | 6 schemas |
+| `09` | Data classification register: open / registered / restricted, personal-data flag | Every column classified; new columns default to Restricted |
+| `10` | Processing register: purpose, legal route, owner, retention | 12 datasets |
+| `11` | Data quality rule register, with the source of every threshold | 14 rules, 6 dimensions |
+| `12` | DQ02 outliers (modified z-score) | 883 flags; Laxmipur z = 711.92 |
+| `13` | DQ03 negatives, DQ04 blanks, DQ06 above target | 77 / 170 / 486 |
+| `15` | DQ07 cumulative falls, DQ09 wrong period, DQ10 undated | 39 / 43 / 83 |
+| `16` | Geography resolver and DQ08 unknown places | 144 unresolved; 4,628 alternative spellings standardised |
+| `17` | DQ13 zero for not applicable, DQ14 outside validity dates | 103 / 23 |
+| `18` | DQ05 missing submissions | 640 gaps |
+| `19` | Resolver stored in an indexed table (performance) | Missing-returns check from 3 min 57 s to 6 s |
+| `20` | DQ11 towns counted inside blocks | 291 |
+| `21` | DQ12 district return reconciliation | 1,365 |
+| `22` | All flags in one results view | 4,538 flags |
+| `23` | Saved runs (`meta.usp_run_dq`) and department scorecard | 1,327 errors, 3,211 warnings |
+| `24` | Encryption at rest (TDE, AES-256) | encryption_state 3 |
+| `25` | Simulated-data notice used by every report page | 1 notice; 0 unmarked rows |
+| `28` | Answer-key score (Phase 1 exit check) | 2,498 of 2,685 caught |
+| `29` | Clean `dim` / `fact` layer with quality status | 45,760 rows |
 
 ## Design choices
 
 - **Staging is text only.** A bad value never stops a load; problems are found by queries, not by load errors.
 - **Flag, don't auto-correct.** Suspicious values are flagged and kept, so every change can be explained.
 - **Blank is not zero.** "Not reported" and "reported as 0" stay different all the way to the report.
-- **Latest-version rule as a view.** Revised beats provisional, then the latest received date wins. The reporting entity is part of the key, so the old and new DISCOM rows in a takeover year are not merged.
+- **Rules as data.** Each rule's logic, threshold and the source of that threshold live in a register, so evidence-based thresholds and assumed ones are told apart.
+- **Measured, not claimed.** Every rule is scored against the answer key, and its known limits are written down.
+- **Name is not identity.** Places are keyed by district, level and name, because block names repeat across districts.
+- **Default deny.** New columns are classified Restricted until reviewed.
+- **Views for logic, tables for heavy results.** Expensive steps are stored in indexed tables and refreshed by procedures.
 - **Re-runnable scripts with expected results.** Anyone can rebuild the database and check they get the same numbers.
 
 ## How to reproduce
 
 **You need:** SQL Server (the free Developer edition is enough) and SSMS; Python 3.9 or later to regenerate data; Power BI Desktop for the report.
 
-1. **Data.** The CSV files used by Steps 1-7 are in `data/`. To regenerate everything, including the large beneficiary registers that are not stored here:
+1. **Data.** The CSV files used by the SQL steps are in `data/`. To regenerate everything, including the large beneficiary registers that are not stored here:
    ```
    python data_generator/gen_oiss_sim.py --out out
    python data_generator/validate.py out
    ```
    The validator prints `OK` when the registers agree with the "true" values. Same seed, same data.
-2. **Database.** In SSMS, open the files in `sql/` in order. For files 02-06, turn on SQLCMD Mode (Query menu → SQLCMD Mode) and set the `DataFolder` line at the top to your data folder. Run each file (F5) and compare the results with the expected values in its comments.
+2. **Database.** In SSMS, run the files in `sql/` in order. For files 02-06 and 28, turn on SQLCMD Mode (Query menu → SQLCMD Mode) and set the `DataFolder` line at the top to your `data` folder. For file 24, follow its comments: type your own passwords in an unsaved copy and keep the certificate backup outside the repository.
+3. **Run the checks and build the clean layer:**
+   ```
+   EXEC meta.usp_run_dq;
+   EXEC fact.usp_load_scheme_achievement;
+   ```
 
 `BULK INSERT` reads the CSV files from the computer where SQL Server runs. On a local install that is your own PC; with Windows sign-in, it reads them with your Windows account's permissions.
 
 ## Assumptions and limitations
 
 - Due dates used for timeliness are **example/assumed**: unit returns 30 June and district returns 15 July after the financial year.
+- Thresholds marked "example/assumed" in `meta.dq_rule` (for example the 1% district tolerance) are design choices, not official standards. The outlier cut-off of 3.5 follows Iglewicz and Hoaglin's published method.
+- Expected returns are derived from reporting history, because there is no official list of which unit must report which scheme.
 - The electrical circle → district weights, the water operator per ULB and the pension rates in the payment ledger are **illustrative**, not official.
 - LGD (Local Government Directory) codes are not filled in yet. 57 of the 58 sub-divisions were identified, and the block → sub-division mapping is low confidence in Gajapati, Keonjhar, Mayurbhanj, Sambalpur and Sundargarh.
-- Scheme names, dates and status were checked on 28 Nov 2026. Conflicting and unverified points are listed in the verification register in [`docs/DATA_README.md`](docs/DATA_README.md).
+- Scheme names, dates and status were checked on 28 Nov 2026; legal and policy status on 30 Nov 2026. Conflicting and unverified points are listed in [`docs/DATA_README.md`](docs/DATA_README.md) and [`docs/COMPLIANCE.md`](docs/COMPLIANCE.md).
 
 ## Repository layout
 
 ```
 ├── README.md
+├── LICENSE
 ├── .gitignore
 ├── sql/                 numbered T-SQL scripts, run in order
 ├── data_generator/      Python generator and validator (standard library only)
 ├── data/                CSV files 01-11 used by the SQL steps
 │   └── answer_key/      planted problems and "true" values (files 25, 90, 91)
 ├── docs/
+│   ├── ARCHITECTURE.md  layers, schemas, GSBPM mapping
+│   ├── COMPLIANCE.md    compliance traceability matrix
 │   └── DATA_README.md   data dictionary, scheme lineage, verification register
-└── powerbi/             Power BI Project files (coming)
+└── powerbi/             Power BI Project files (Phase 4)
 ```
 
 ## Built with
 
-SQL Server 2025 (Developer edition) · SSMS 22 · Python 3.13 · Power BI Desktop · Git
+SQL Server 2025 (Enterprise Developer edition) · SSMS 22 · Python 3.13 · Power BI Desktop · Git
 
 ## Data sources and attribution
 
