@@ -135,8 +135,8 @@ No dataset from data.gov.in is used, so the Government Open Data License – Ind
 
 ## Licence
 
-TODO: choose a licence before publishing.
+Released under the [MIT License](LICENSE). It covers the code and the simulated data in this repository. Place names, scheme facts and the documents linked above belong to their original publishers.
 
 ## Author
 
-Bikram Keshari Samal · [LinkedIn](TODO) · [bkdigital.tech](https://bkdigital.tech)
+Bikram Keshari Samal · [LinkedIn](https://www.linkedin.com/in/bksamal-consultant/) · [bkdigital.tech](https://bkdigital.tech)
