@@ -1,0 +1,62 @@
+entity_type,alias,canonical_id,canonical_name,alias_source
+District,Baleswar,D05,Balasore,State portal (bracketed alias)
+District,Debagarh,D08,Deogarh,State portal (bracketed alias)
+District,Kendujhar,D16,Keonjhar,State portal (bracketed alias)
+District,Sonepur,D29,Subarnapur,State portal (bracketed alias)
+District,Khurda,D15,Khordha,Odisha Reference Annual 2017; SEC ULB list 2022
+District,Sundergarh,D30,Sundargarh,Odisha Reference Annual 2017
+District,Nawarangpur,D23,Nabarangpur,Odisha Reference Annual 2017
+District,Kondhamal,D18,Kandhamal,Odisha Reference Annual 2017
+District,Jagatsinghpur,D14,Jagatsinghapur,Odisha Reference Annual 2017; SEC ULB list 2022
+District,Baragarh,D04,Bargarh,SEC ULB list 2022
+District,Nowrangpur,D23,Nabarangpur,SEC ULB list 2022
+District,Nuapara,D24,Nuapada,SEC ULB list 2022
+District,Baleshwar,D05,Balasore,"News reports, Nov 2026 (CM programme at Baleshwar)"
+District,Bolangir,D03,Balangir,Tata Power press release (WESCO circles)
+District,Phulbani,D18,Kandhamal,District HQ name used as district (ULB list)
+ULB,Jeypore,U071,Jaypore,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Sunabeda,U074,Sunabedha,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Titlagarh,U008,Titilagarh,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Kantabanji,U005,Kantabanjhi,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Patnagad,U006,Patnagarh,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Bargarh,U014,Baragarh,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Padmapur,U015,Padampur,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Barpali,U016,Barpalli,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Boudh,U022,Boudhgarh,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Athagada,U023,Athagarh,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Kamakshyanagar,U029,Kamakhyanagar,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Kashinagara,U031,Kasinagar,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Kabisuryanagar,U042,Kavisuryanagar,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Khallikote,U043,Khallikot,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Polasara,U045,Polsora,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Purushottampur,U046,Purusottampur,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Sorada,U048,Soroda,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Byasanagar,U052,Vyasanagar,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Dharmagada,U058,Dharamgarh,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Junagada,U057,Junagarh,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Keonjhar,U066,Keonjhorgarh,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Jatani,U069,Jatni,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Khordha,U070,Khurda,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Rayagada,U099,Raygada,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Nawarangpur,U085,Nowrangpur,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Khadial,U088,Khariar,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Khadial Road,U089,Khariar Road,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Nimapada,U094,Nimapara,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Dashapalla,U083,Daspala,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Khandapada,U081,Khandapara,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Tarbha,U104,Tarva,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Chandabali,U020,Chandbali,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Brahmapur,U110,Berhampur,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Baliguda,U091,Balliguda,"Wikipedia, List of urban local bodies in Odisha"
+ULB,Chhatrapur,U036,Chatrapur,"Wikipedia, List of urban local bodies in Odisha"
+Electrical circle,Aska,C13,Aksa,Spelling in Tata Power release vs common spelling
+Electrical circle,Bhanjanagar,C14,Bhanjannagar,Spelling in Tata Power release vs common spelling
+Electrical circle,Balangir,C09,Bolangir,Spelling in Tata Power release vs common spelling
+Tourist centre,Konark,D26,Puri,"Place name used instead of district (maps to district, not an alias of it)"
+Tourist centre,Satapada,D26,Puri,"Place name used instead of district (maps to district, not an alias of it)"
+Tourist centre,Barkul,D15,Khordha,"Place name used instead of district (maps to district, not an alias of it)"
+Tourist centre,Gopalpur,D10,Ganjam,"Place name used instead of district (maps to district, not an alias of it)"
+Tourist centre,Tampara,D10,Ganjam,"Place name used instead of district (maps to district, not an alias of it)"
+Tourist centre,Similipal,D22,Mayurbhanj,"Place name used instead of district (maps to district, not an alias of it)"
+Tourist centre,Daringbadi,D18,Kandhamal,"Place name used instead of district (maps to district, not an alias of it)"
+Tourist centre,Hirakud,D28,Sambalpur,"Place name used instead of district (maps to district, not an alias of it)"

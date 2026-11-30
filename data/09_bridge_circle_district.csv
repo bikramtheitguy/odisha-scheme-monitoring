@@ -1,0 +1,35 @@
+circle_id,circle_name,predecessor_discom,successor_discom,takeover_date,district_id,district_name,allocation_weight,note
+C01,Bhubaneswar Electrical Circle-I,CESU,TPCODL,2020-06-01,D15,Khordha,0.5,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C02,Bhubaneswar Electrical Circle-II,CESU,TPCODL,2020-06-01,D15,Khordha,0.5,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C02,Bhubaneswar Electrical Circle-II,CESU,TPCODL,2020-06-01,D26,Puri,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C02,Bhubaneswar Electrical Circle-II,CESU,TPCODL,2020-06-01,D25,Nayagarh,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C03,Cuttack,CESU,TPCODL,2020-06-01,D07,Cuttack,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C04,Paradip,CESU,TPCODL,2020-06-01,D14,Jagatsinghapur,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C04,Paradip,CESU,TPCODL,2020-06-01,D20,Kendrapara,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C05,Dhenkanal,CESU,TPCODL,2020-06-01,D09,Dhenkanal,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C05,Dhenkanal,CESU,TPCODL,2020-06-01,D01,Angul,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C06,Rourkela,WESCO,TPWODL,2021-01-01,D30,Sundargarh,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C07,Burla,WESCO,TPWODL,2021-01-01,D28,Sambalpur,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C07,Burla,WESCO,TPWODL,2021-01-01,D12,Jharsuguda,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C07,Burla,WESCO,TPWODL,2021-01-01,D08,Deogarh,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C08,Bhawanipatna,WESCO,TPWODL,2021-01-01,D17,Kalahandi,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C08,Bhawanipatna,WESCO,TPWODL,2021-01-01,D24,Nuapada,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C09,Bolangir,WESCO,TPWODL,2021-01-01,D03,Balangir,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C09,Bolangir,WESCO,TPWODL,2021-01-01,D29,Subarnapur,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C09,Bolangir,WESCO,TPWODL,2021-01-01,D02,Boudh,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C10,Bargarh,WESCO,TPWODL,2021-01-01,D04,Bargarh,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C11,Ganjam City,SOUTHCO,TPSODL,2021-01-01,D10,Ganjam,0.35,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C12,Berhampur,SOUTHCO,TPSODL,2021-01-01,D10,Ganjam,0.35,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C12,Berhampur,SOUTHCO,TPSODL,2021-01-01,D11,Gajapati,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C13,Aksa,SOUTHCO,TPSODL,2021-01-01,D10,Ganjam,0.15,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C14,Bhanjannagar,SOUTHCO,TPSODL,2021-01-01,D10,Ganjam,0.15,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C14,Bhanjannagar,SOUTHCO,TPSODL,2021-01-01,D18,Kandhamal,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C15,Jeypore,SOUTHCO,TPSODL,2021-01-01,D19,Koraput,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C15,Jeypore,SOUTHCO,TPSODL,2021-01-01,D23,Nabarangpur,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C15,Jeypore,SOUTHCO,TPSODL,2021-01-01,D21,Malkangiri,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C16,Rayagada,SOUTHCO,TPSODL,2021-01-01,D27,Rayagada,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C17,Balasore,NESCO,TPNODL,2021-04-01,D05,Balasore,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C18,Bhadrak,NESCO,TPNODL,2021-04-01,D06,Bhadrak,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C19,Baripada,NESCO,TPNODL,2021-04-01,D22,Mayurbhanj,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C20,Jajpur,NESCO,TPNODL,2021-04-01,D13,Jajpur,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries
+C21,Keonjhar,NESCO,TPNODL,2021-04-01,D16,Keonjhar,1.0,ILLUSTRATIVE mapping for practice - not official DISCOM boundaries

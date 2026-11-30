@@ -1,0 +1,117 @@
+scheme_code,unit_id,unit_name,measure,value_in_register
+SSE01,B179,Boipariguda,Active pensioners on 31 Mar 2026,9358
+SSE02,B179,Boipariguda,Active pensioners on 31 Mar 2026,1382
+SSE01,B180,Boriguma,Active pensioners on 31 Mar 2026,7078
+SSE02,B180,Boriguma,Active pensioners on 31 Mar 2026,1026
+SSE01,B181,Jeypore,Active pensioners on 31 Mar 2026,10452
+SSE02,B181,Jeypore,Active pensioners on 31 Mar 2026,1524
+SSE01,B182,Kotpad,Active pensioners on 31 Mar 2026,10454
+SSE02,B182,Kotpad,Active pensioners on 31 Mar 2026,1616
+SSE01,B183,Kundura,Active pensioners on 31 Mar 2026,4616
+SSE02,B183,Kundura,Active pensioners on 31 Mar 2026,677
+SSE01,B184,Bandhugaon,Active pensioners on 31 Mar 2026,8098
+SSE02,B184,Bandhugaon,Active pensioners on 31 Mar 2026,1259
+SSE01,B185,Dasmantapur,Active pensioners on 31 Mar 2026,7631
+SSE02,B185,Dasmantapur,Active pensioners on 31 Mar 2026,1181
+SSE01,B186,Koraput,Active pensioners on 31 Mar 2026,12188
+SSE02,B186,Koraput,Active pensioners on 31 Mar 2026,1840
+SSE01,B187,Lamataput,Active pensioners on 31 Mar 2026,13007
+SSE02,B187,Lamataput,Active pensioners on 31 Mar 2026,1940
+SSE01,B188,Laxmipur,Active pensioners on 31 Mar 2026,10864
+SSE02,B188,Laxmipur,Active pensioners on 31 Mar 2026,1602
+SSE01,B189,Nandapur,Active pensioners on 31 Mar 2026,12078
+SSE02,B189,Nandapur,Active pensioners on 31 Mar 2026,1842
+SSE01,B190,Narayanpatna,Active pensioners on 31 Mar 2026,4139
+SSE02,B190,Narayanpatna,Active pensioners on 31 Mar 2026,629
+SSE01,B191,Potangi,Active pensioners on 31 Mar 2026,9996
+SSE02,B191,Potangi,Active pensioners on 31 Mar 2026,1449
+SSE01,B192,Similiguda,Active pensioners on 31 Mar 2026,6610
+SSE02,B192,Similiguda,Active pensioners on 31 Mar 2026,959
+SSE01,U071,Jaypore,Active pensioners on 31 Mar 2026,5384
+SSE02,U071,Jaypore,Active pensioners on 31 Mar 2026,708
+SSE01,U072,Koraput,Active pensioners on 31 Mar 2026,3621
+SSE02,U072,Koraput,Active pensioners on 31 Mar 2026,450
+SSE01,U073,Kotpad,Active pensioners on 31 Mar 2026,3303
+SSE02,U073,Kotpad,Active pensioners on 31 Mar 2026,430
+SSE01,U074,Sunabedha,Active pensioners on 31 Mar 2026,6894
+SSE02,U074,Sunabedha,Active pensioners on 31 Mar 2026,896
+FSC01,B179,Boipariguda,Persons on active cards on 31 Mar 2026,84389
+FSC02,B179,Boipariguda,Persons on active cards on 31 Mar 2026,1122
+FSC01,B180,Boriguma,Persons on active cards on 31 Mar 2026,62783
+FSC02,B180,Boriguma,Persons on active cards on 31 Mar 2026,940
+FSC01,B181,Jeypore,Persons on active cards on 31 Mar 2026,97007
+FSC02,B181,Jeypore,Persons on active cards on 31 Mar 2026,1349
+FSC01,B182,Kotpad,Persons on active cards on 31 Mar 2026,91034
+FSC02,B182,Kotpad,Persons on active cards on 31 Mar 2026,1435
+FSC01,B183,Kundura,Persons on active cards on 31 Mar 2026,43447
+FSC02,B183,Kundura,Persons on active cards on 31 Mar 2026,758
+FSC01,B184,Bandhugaon,Persons on active cards on 31 Mar 2026,68617
+FSC02,B184,Bandhugaon,Persons on active cards on 31 Mar 2026,761
+FSC01,B185,Dasmantapur,Persons on active cards on 31 Mar 2026,67062
+FSC02,B185,Dasmantapur,Persons on active cards on 31 Mar 2026,977
+FSC01,B186,Koraput,Persons on active cards on 31 Mar 2026,119042
+FSC02,B186,Koraput,Persons on active cards on 31 Mar 2026,1810
+FSC01,B187,Lamataput,Persons on active cards on 31 Mar 2026,120669
+FSC02,B187,Lamataput,Persons on active cards on 31 Mar 2026,1675
+FSC01,B188,Laxmipur,Persons on active cards on 31 Mar 2026,97121
+FSC02,B188,Laxmipur,Persons on active cards on 31 Mar 2026,1546
+FSC01,B189,Nandapur,Persons on active cards on 31 Mar 2026,113064
+FSC02,B189,Nandapur,Persons on active cards on 31 Mar 2026,2056
+FSC01,B190,Narayanpatna,Persons on active cards on 31 Mar 2026,36192
+FSC02,B190,Narayanpatna,Persons on active cards on 31 Mar 2026,615
+FSC01,B191,Potangi,Persons on active cards on 31 Mar 2026,93834
+FSC02,B191,Potangi,Persons on active cards on 31 Mar 2026,1832
+FSC01,B192,Similiguda,Persons on active cards on 31 Mar 2026,60338
+FSC02,B192,Similiguda,Persons on active cards on 31 Mar 2026,1040
+FSC01,U071,Jaypore,Persons on active cards on 31 Mar 2026,31422
+FSC02,U071,Jaypore,Persons on active cards on 31 Mar 2026,701
+FSC01,U072,Koraput,Persons on active cards on 31 Mar 2026,21835
+FSC02,U072,Koraput,Persons on active cards on 31 Mar 2026,589
+FSC01,U073,Kotpad,Persons on active cards on 31 Mar 2026,19331
+FSC02,U073,Kotpad,Persons on active cards on 31 Mar 2026,415
+FSC01,U074,Sunabedha,Persons on active cards on 31 Mar 2026,39379
+FSC02,U074,Sunabedha,Persons on active cards on 31 Mar 2026,949
+HFW01,B179,Boipariguda,"JSY paid, FY 2024-25",1747
+HFW01,B179,Boipariguda,"JSY paid, FY 2025-26",1846
+HFW01,B180,Boriguma,"JSY paid, FY 2024-25",1327
+HFW01,B180,Boriguma,"JSY paid, FY 2025-26",1296
+HFW01,B181,Jeypore,"JSY paid, FY 2024-25",2061
+HFW01,B181,Jeypore,"JSY paid, FY 2025-26",2086
+HFW01,B182,Kotpad,"JSY paid, FY 2024-25",1773
+HFW01,B182,Kotpad,"JSY paid, FY 2025-26",1863
+HFW01,B183,Kundura,"JSY paid, FY 2024-25",907
+HFW01,B183,Kundura,"JSY paid, FY 2025-26",929
+HFW01,B184,Bandhugaon,"JSY paid, FY 2024-25",1424
+HFW01,B184,Bandhugaon,"JSY paid, FY 2025-26",1413
+HFW01,B185,Dasmantapur,"JSY paid, FY 2024-25",1278
+HFW01,B185,Dasmantapur,"JSY paid, FY 2025-26",1305
+HFW01,B186,Koraput,"JSY paid, FY 2024-25",2230
+HFW01,B186,Koraput,"JSY paid, FY 2025-26",2348
+HFW01,B187,Lamataput,"JSY paid, FY 2024-25",2411
+HFW01,B187,Lamataput,"JSY paid, FY 2025-26",2516
+HFW01,B188,Laxmipur,"JSY paid, FY 2024-25",2088
+HFW01,B188,Laxmipur,"JSY paid, FY 2025-26",2121
+HFW01,B189,Nandapur,"JSY paid, FY 2024-25",2288
+HFW01,B189,Nandapur,"JSY paid, FY 2025-26",2358
+HFW01,B190,Narayanpatna,"JSY paid, FY 2024-25",700
+HFW01,B190,Narayanpatna,"JSY paid, FY 2025-26",680
+HFW01,B191,Potangi,"JSY paid, FY 2024-25",2033
+HFW01,B191,Potangi,"JSY paid, FY 2025-26",2003
+HFW01,B192,Similiguda,"JSY paid, FY 2024-25",1256
+HFW01,B192,Similiguda,"JSY paid, FY 2025-26",1273
+HFW01,U071,Jaypore,"JSY paid, FY 2024-25",1048
+HFW01,U071,Jaypore,"JSY paid, FY 2025-26",1077
+HFW01,U072,Koraput,"JSY paid, FY 2024-25",736
+HFW01,U072,Koraput,"JSY paid, FY 2025-26",730
+HFW01,U073,Kotpad,"JSY paid, FY 2024-25",635
+HFW01,U073,Kotpad,"JSY paid, FY 2025-26",657
+HFW01,U074,Sunabedha,"JSY paid, FY 2024-25",1307
+HFW01,U074,Sunabedha,"JSY paid, FY 2025-26",1342
+HUD01,U071,Jaypore,"Houses sanctioned, cumulative to 31 Mar 2026",865
+HUD01,U071,Jaypore,"Houses completed, cumulative to 31 Mar 2026",708
+HUD01,U072,Koraput,"Houses sanctioned, cumulative to 31 Mar 2026",823
+HUD01,U072,Koraput,"Houses completed, cumulative to 31 Mar 2026",673
+HUD01,U073,Kotpad,"Houses sanctioned, cumulative to 31 Mar 2026",921
+HUD01,U073,Kotpad,"Houses completed, cumulative to 31 Mar 2026",746
+HUD01,U074,Sunabedha,"Houses sanctioned, cumulative to 31 Mar 2026",1475
+HUD01,U074,Sunabedha,"Houses completed, cumulative to 31 Mar 2026",1192

@@ -1,0 +1,191 @@
+scheme_code,financial_year,fy_start,fy_end,scheme_name_as_reported,status_in_period,months_covered,note
+HFW01,2016-17,2016-04-01,2017-03-31,NHM - Janani Suraksha Yojana (JSY),Active,12,
+HFW01,2017-18,2017-04-01,2018-03-31,NHM - Janani Suraksha Yojana (JSY),Active,12,
+HFW01,2018-19,2018-04-01,2019-03-31,NHM - Janani Suraksha Yojana (JSY),Active,12,
+HFW01,2019-20,2019-04-01,2020-03-31,NHM - Janani Suraksha Yojana (JSY),Active,12,
+HFW01,2020-21,2020-04-01,2021-03-31,NHM - Janani Suraksha Yojana (JSY),Active,12,
+HFW01,2021-22,2021-04-01,2022-03-31,NHM - Janani Suraksha Yojana (JSY),Active,12,
+HFW01,2022-23,2022-04-01,2023-03-31,NHM - Janani Suraksha Yojana (JSY),Active,12,
+HFW01,2023-24,2023-04-01,2024-03-31,NHM - Janani Suraksha Yojana (JSY),Active,12,
+HFW01,2024-25,2024-04-01,2025-03-31,NHM - Janani Suraksha Yojana (JSY),Active,12,
+HFW01,2025-26,2025-04-01,2026-03-31,NHM - Janani Suraksha Yojana (JSY),Active,12,
+HFW02,2016-17,2016-04-01,2017-03-31,Biju Krushak Kalyan Yojana (BKKY) / RSBY,Active (predecessor schemes),12,Eligible = BKKY/RSBY enrolled families
+HFW02,2017-18,2017-04-01,2018-03-31,Biju Krushak Kalyan Yojana (BKKY) / RSBY,Active (predecessor schemes),12,Eligible = BKKY/RSBY enrolled families
+HFW02,2018-19,2018-04-01,2019-03-31,BSKY / BKKY (transition year),Transition - BSKY launched 15 Aug 2018,12,Definition break: eligible families widen under BSKY
+HFW02,2019-20,2019-04-01,2020-03-31,Biju Swasthya Kalyan Yojana (BSKY),Active,12,
+HFW02,2020-21,2020-04-01,2021-03-31,Biju Swasthya Kalyan Yojana (BSKY),Active,12,
+HFW02,2021-22,2021-04-01,2022-03-31,Biju Swasthya Kalyan Yojana (BSKY),Active,12,
+HFW02,2022-23,2022-04-01,2023-03-31,Biju Swasthya Kalyan Yojana (BSKY),Active,12,
+HFW02,2023-24,2023-04-01,2024-03-31,Biju Swasthya Kalyan Yojana (BSKY),Active,12,
+HFW02,2024-25,2024-04-01,2025-03-31,Gopabandhu Jan Arogya Yojana (GJAY) (formerly BSKY),Renamed,12,BSKY benefits continued during transition
+HFW02,2025-26,2025-04-01,2026-03-31,AB PM-JAY - GJAY,Converged - AB PM-JAY launched in Odisha 11 Apr 2025,12,
+HFW03,2016-17,2016-04-01,2017-03-31,UIP / Mission Indradhanush,Active,12,
+HFW03,2017-18,2017-04-01,2018-03-31,UIP / Mission Indradhanush,Active,12,
+HFW03,2018-19,2018-04-01,2019-03-31,UIP / Mission Indradhanush,Active,12,
+HFW03,2019-20,2019-04-01,2020-03-31,UIP / Mission Indradhanush,Active,12,
+HFW03,2020-21,2020-04-01,2021-03-31,UIP / Mission Indradhanush,Active,12,
+HFW03,2021-22,2021-04-01,2022-03-31,UIP / Mission Indradhanush,Active,12,
+HFW03,2022-23,2022-04-01,2023-03-31,UIP / Mission Indradhanush,Active,12,
+HFW03,2023-24,2023-04-01,2024-03-31,UIP / Mission Indradhanush,Active,12,
+HFW03,2024-25,2024-04-01,2025-03-31,UIP / Mission Indradhanush,Active,12,
+HFW03,2025-26,2025-04-01,2026-03-31,UIP / Mission Indradhanush,Active,12,
+FSC01,2016-17,2016-04-01,2017-03-31,NFSA (AAY + PHH),Active,12,
+FSC01,2017-18,2017-04-01,2018-03-31,NFSA (AAY + PHH),Active,12,
+FSC01,2018-19,2018-04-01,2019-03-31,NFSA (AAY + PHH),Active,12,
+FSC01,2019-20,2019-04-01,2020-03-31,NFSA (AAY + PHH),Active,12,
+FSC01,2020-21,2020-04-01,2021-03-31,NFSA (AAY + PHH),Active,12,
+FSC01,2021-22,2021-04-01,2022-03-31,NFSA (AAY + PHH),Active,12,
+FSC01,2022-23,2022-04-01,2023-03-31,NFSA (AAY + PHH),Active,12,
+FSC01,2023-24,2023-04-01,2024-03-31,NFSA / PMGKAY (free foodgrains from Jan 2024),Active,12,FY 2024-25 onward affected by e-KYC deletions (drive from Aug 2024)
+FSC01,2024-25,2024-04-01,2025-03-31,NFSA / PMGKAY (free foodgrains from Jan 2024),Active,12,FY 2024-25 onward affected by e-KYC deletions (drive from Aug 2024)
+FSC01,2025-26,2025-04-01,2026-03-31,NFSA / PMGKAY (free foodgrains from Jan 2024),Active,12,FY 2024-25 onward affected by e-KYC deletions (drive from Aug 2024)
+FSC02,2016-17,2016-04-01,2017-03-31,SFSS (not yet launched),Pre-launch - not applicable,0,"Must be blank, not zero"
+FSC02,2017-18,2017-04-01,2018-03-31,SFSS (not yet launched),Pre-launch - not applicable,0,"Must be blank, not zero"
+FSC02,2018-19,2018-04-01,2019-03-31,State Food Security Scheme (SFSS),Launched 2 Oct 2018,6,Part year
+FSC02,2019-20,2019-04-01,2020-03-31,State Food Security Scheme (SFSS),Active,12,
+FSC02,2020-21,2020-04-01,2021-03-31,State Food Security Scheme (SFSS),Active,12,
+FSC02,2021-22,2021-04-01,2022-03-31,State Food Security Scheme (SFSS),Active,12,
+FSC02,2022-23,2022-04-01,2023-03-31,State Food Security Scheme (SFSS),Active,12,
+FSC02,2023-24,2023-04-01,2024-03-31,State Food Security Scheme (SFSS),Active,12,
+FSC02,2024-25,2024-04-01,2025-03-31,State Food Security Scheme (SFSS),Active,12,
+FSC02,2025-26,2025-04-01,2026-03-31,State Food Security Scheme (SFSS),Active,12,
+FSC03,2016-17,2016-04-01,2017-03-31,Ration card - new applications,Active,12,
+FSC03,2017-18,2017-04-01,2018-03-31,Ration card - new applications,Active,12,
+FSC03,2018-19,2018-04-01,2019-03-31,Ration card - new applications,Active,12,
+FSC03,2019-20,2019-04-01,2020-03-31,Ration card - new applications,Active,12,
+FSC03,2020-21,2020-04-01,2021-03-31,Ration card - new applications,Active,12,
+FSC03,2021-22,2021-04-01,2022-03-31,Ration card - new applications,Active,12,
+FSC03,2022-23,2022-04-01,2023-03-31,Ration card - new applications,Active,12,
+FSC03,2023-24,2023-04-01,2024-03-31,Ration card - new applications,Active,12,
+FSC03,2024-25,2024-04-01,2025-03-31,Ration card - new applications,Active,12,
+FSC03,2025-26,2025-04-01,2026-03-31,Ration card - new applications (special drive),Active,12,Applications surge in the 2025-26 drive
+SSE01,2016-17,2016-04-01,2017-03-31,Madhu Babu Pension Yojana (MBPY),Active (quota-bound),12,
+SSE01,2017-18,2017-04-01,2018-03-31,Madhu Babu Pension Yojana (MBPY),Active (quota-bound),12,
+SSE01,2018-19,2018-04-01,2019-03-31,Madhu Babu Pension Yojana (MBPY),Active (quota-bound),12,
+SSE01,2019-20,2019-04-01,2020-03-31,Madhu Babu Pension Yojana (MBPY),Active (quota-bound),12,
+SSE01,2020-21,2020-04-01,2021-03-31,Madhu Babu Pension Yojana (MBPY),Active (quota-bound),12,
+SSE01,2021-22,2021-04-01,2022-03-31,Madhu Babu Pension Yojana (MBPY),Active (quota-bound),12,
+SSE01,2022-23,2022-04-01,2023-03-31,Madhu Babu Pension Yojana (MBPY),Active (quota-bound),12,
+SSE01,2023-24,2023-04-01,2024-03-31,Madhu Babu Pension Yojana (MBPY),Active (quota-bound),12,
+SSE01,2024-25,2024-04-01,2025-03-31,Madhu Babu Pension Yojana (MBPY),Active (quota-bound),12,
+SSE01,2025-26,2025-04-01,2026-03-31,Madhu Babu Pension Yojana (MBPY),Active (quota-bound),12,
+SSE02,2016-17,2016-04-01,2017-03-31,NSAP (IGNOAPS / IGNWPS / IGNDPS),Active,12,
+SSE02,2017-18,2017-04-01,2018-03-31,NSAP (IGNOAPS / IGNWPS / IGNDPS),Active,12,
+SSE02,2018-19,2018-04-01,2019-03-31,NSAP (IGNOAPS / IGNWPS / IGNDPS),Active,12,
+SSE02,2019-20,2019-04-01,2020-03-31,NSAP (IGNOAPS / IGNWPS / IGNDPS),Active,12,
+SSE02,2020-21,2020-04-01,2021-03-31,NSAP (IGNOAPS / IGNWPS / IGNDPS),Active,12,
+SSE02,2021-22,2021-04-01,2022-03-31,NSAP (IGNOAPS / IGNWPS / IGNDPS),Active,12,
+SSE02,2022-23,2022-04-01,2023-03-31,NSAP (IGNOAPS / IGNWPS / IGNDPS),Active,12,
+SSE02,2023-24,2023-04-01,2024-03-31,NSAP (IGNOAPS / IGNWPS / IGNDPS),Active,12,
+SSE02,2024-25,2024-04-01,2025-03-31,NSAP (IGNOAPS / IGNWPS / IGNDPS),Active,12,
+SSE02,2025-26,2025-04-01,2026-03-31,NSAP (IGNOAPS / IGNWPS / IGNDPS),Active,12,
+HUD01,2016-17,2016-04-01,2017-03-31,PMAY-U (Housing for All),Active,12,
+HUD01,2017-18,2017-04-01,2018-03-31,PMAY-U (Housing for All),Active,12,
+HUD01,2018-19,2018-04-01,2019-03-31,PMAY-U (Housing for All),Active,12,
+HUD01,2019-20,2019-04-01,2020-03-31,PMAY-U (Housing for All),Active,12,
+HUD01,2020-21,2020-04-01,2021-03-31,PMAY-U (Housing for All),Active,12,
+HUD01,2021-22,2021-04-01,2022-03-31,PMAY-U (Housing for All),Active,12,
+HUD01,2022-23,2022-04-01,2023-03-31,PMAY-U (Housing for All),Active,12,
+HUD01,2023-24,2023-04-01,2024-03-31,PMAY-U (Housing for All),Active,12,
+HUD01,2024-25,2024-04-01,2025-03-31,PMAY-U & PMAY-U 2.0 (combined return),Overlap - PMAY-U 2.0 approved 9 Aug 2024,12,Two scheme versions in one figure
+HUD01,2025-26,2025-04-01,2026-03-31,PMAY-U & PMAY-U 2.0 (combined return),Overlap - PMAY-U 2.0 approved 9 Aug 2024,12,Two scheme versions in one figure
+HUD02,2016-17,2016-04-01,2017-03-31,DAY-NULM,Active,12,
+HUD02,2017-18,2017-04-01,2018-03-31,DAY-NULM,Active,12,
+HUD02,2018-19,2018-04-01,2019-03-31,DAY-NULM,Active,12,
+HUD02,2019-20,2019-04-01,2020-03-31,DAY-NULM,Active,12,
+HUD02,2020-21,2020-04-01,2021-03-31,DAY-NULM,Active,12,
+HUD02,2021-22,2021-04-01,2022-03-31,DAY-NULM,Active,12,
+HUD02,2022-23,2022-04-01,2023-03-31,DAY-NULM,Active,12,
+HUD02,2023-24,2023-04-01,2024-03-31,DAY-NULM,Active,12,
+HUD02,2024-25,2024-04-01,2025-03-31,DAY-NULM,Ended 30 Sep 2024,6,Part year
+HUD02,2025-26,2025-04-01,2026-03-31,(no scheme - DAY-NULM ended; successor not launched),Ended - not applicable,0,"Must be blank, not zero or carried forward"
+HUD03,2016-17,2016-04-01,2017-03-31,Urban water supply (state plan / AMRUT),Active,12,
+HUD03,2017-18,2017-04-01,2018-03-31,BASUDHA / AMRUT,Active,12,BASUDHA launched 2017-18
+HUD03,2018-19,2018-04-01,2019-03-31,BASUDHA / AMRUT,Active,12,BASUDHA launched 2017-18
+HUD03,2019-20,2019-04-01,2020-03-31,Drink from Tap / BASUDHA / AMRUT,Active,12,Drink from Tap start date conflicts across sources
+HUD03,2020-21,2020-04-01,2021-03-31,Drink from Tap / BASUDHA / AMRUT,Active,12,Drink from Tap start date conflicts across sources
+HUD03,2021-22,2021-04-01,2022-03-31,Drink from Tap / BASUDHA / AMRUT 2.0,Active,12,
+HUD03,2022-23,2022-04-01,2023-03-31,Drink from Tap / BASUDHA / AMRUT 2.0,Active,12,
+HUD03,2023-24,2023-04-01,2024-03-31,Drink from Tap / BASUDHA / AMRUT 2.0,Active,12,
+HUD03,2024-25,2024-04-01,2025-03-31,Drink from Tap / BASUDHA / AMRUT 2.0,Active,12,
+HUD03,2025-26,2025-04-01,2026-03-31,Drink from Tap / BASUDHA / AMRUT 2.0,Active,12,
+HUD04,2016-17,2016-04-01,2017-03-31,Trade licence,Active,12,
+HUD04,2017-18,2017-04-01,2018-03-31,Trade licence,Active,12,
+HUD04,2018-19,2018-04-01,2019-03-31,Trade licence,Active,12,
+HUD04,2019-20,2019-04-01,2020-03-31,Trade licence,Active,12,
+HUD04,2020-21,2020-04-01,2021-03-31,Trade licence,Active,12,
+HUD04,2021-22,2021-04-01,2022-03-31,Trade licence,Active,12,
+HUD04,2022-23,2022-04-01,2023-03-31,Trade licence,Active,12,
+HUD04,2023-24,2023-04-01,2024-03-31,Trade licence,Active,12,
+HUD04,2024-25,2024-04-01,2025-03-31,Trade licence,Active,12,
+HUD04,2025-26,2025-04-01,2026-03-31,Trade licence,Active,12,
+ENE01,2016-17,2016-04-01,2017-03-31,LT domestic consumers,Active,12,Reporting DISCOM changes 2020-21 / 2021-22
+ENE01,2017-18,2017-04-01,2018-03-31,LT domestic consumers,Active,12,Reporting DISCOM changes 2020-21 / 2021-22
+ENE01,2018-19,2018-04-01,2019-03-31,LT domestic consumers,Active,12,Reporting DISCOM changes 2020-21 / 2021-22
+ENE01,2019-20,2019-04-01,2020-03-31,LT domestic consumers,Active,12,Reporting DISCOM changes 2020-21 / 2021-22
+ENE01,2020-21,2020-04-01,2021-03-31,LT domestic consumers,Active,12,Reporting DISCOM changes 2020-21 / 2021-22
+ENE01,2021-22,2021-04-01,2022-03-31,LT domestic consumers,Active,12,Reporting DISCOM changes 2020-21 / 2021-22
+ENE01,2022-23,2022-04-01,2023-03-31,LT domestic consumers,Active,12,Reporting DISCOM changes 2020-21 / 2021-22
+ENE01,2023-24,2023-04-01,2024-03-31,LT domestic consumers,Active,12,Reporting DISCOM changes 2020-21 / 2021-22
+ENE01,2024-25,2024-04-01,2025-03-31,LT domestic consumers,Active,12,Reporting DISCOM changes 2020-21 / 2021-22
+ENE01,2025-26,2025-04-01,2026-03-31,LT domestic consumers,Active,12,Reporting DISCOM changes 2020-21 / 2021-22
+ENE02,2016-17,2016-04-01,2017-03-31,DDUGJY,Active,12,
+ENE02,2017-18,2017-04-01,2018-03-31,Saubhagya (from 11 Oct 2017) / DDUGJY,Active,12,Two schemes in one return
+ENE02,2018-19,2018-04-01,2019-03-31,Saubhagya,Active,12,All willing households declared electrified by 31 Mar 2019
+ENE02,2019-20,2019-04-01,2020-03-31,Saubhagya (additional households),Active,12,
+ENE02,2020-21,2020-04-01,2021-03-31,Saubhagya (additional households),Active,12,
+ENE02,2021-22,2021-04-01,2022-03-31,Saubhagya / DDUGJY (closure year),Closed 31 Mar 2022,12,
+ENE02,2022-23,2022-04-01,2023-03-31,RDSS (left-out households),Active,12,Most blocks report zero - a real zero
+ENE02,2023-24,2023-04-01,2024-03-31,RDSS (left-out households),Active,12,Most blocks report zero - a real zero
+ENE02,2024-25,2024-04-01,2025-03-31,RDSS (left-out households),Active,12,Most blocks report zero - a real zero
+ENE02,2025-26,2025-04-01,2026-03-31,RDSS (left-out households),Active,12,Most blocks report zero - a real zero
+ENE03,2016-17,2016-04-01,2017-03-31,Grid Connected Rooftop Solar Programme - Phase I,Active,12,Phase II approved 19 Feb 2019
+ENE03,2017-18,2017-04-01,2018-03-31,Grid Connected Rooftop Solar Programme - Phase I,Active,12,Phase II approved 19 Feb 2019
+ENE03,2018-19,2018-04-01,2019-03-31,Grid Connected Rooftop Solar Programme - Phase I,Active,12,Phase II approved 19 Feb 2019
+ENE03,2019-20,2019-04-01,2020-03-31,Rooftop Solar Programme Phase II,Active,12,
+ENE03,2020-21,2020-04-01,2021-03-31,Rooftop Solar Programme Phase II,Active,12,
+ENE03,2021-22,2021-04-01,2022-03-31,Rooftop Solar Programme Phase II,Active,12,
+ENE03,2022-23,2022-04-01,2023-03-31,Rooftop Solar Programme Phase II,Active,12,
+ENE03,2023-24,2023-04-01,2024-03-31,Rooftop Solar Phase II / PM Surya Ghar (from Feb 2024),Transition,12,
+ENE03,2024-25,2024-04-01,2025-03-31,PM Surya Ghar: Muft Bijli Yojana,Active (Phase II subsumed),12,
+ENE03,2025-26,2025-04-01,2026-03-31,PM Surya Ghar: Muft Bijli Yojana,Active (Phase II subsumed),12,
+ENE04,2016-17,2016-04-01,2017-03-31,PM-KUSUM (not yet launched),Pre-launch - not applicable,0,"Must be blank, not zero"
+ENE04,2017-18,2017-04-01,2018-03-31,PM-KUSUM (not yet launched),Pre-launch - not applicable,0,"Must be blank, not zero"
+ENE04,2018-19,2018-04-01,2019-03-31,PM-KUSUM,Launched March 2019,1,True zero: launched in the last month of the FY
+ENE04,2019-20,2019-04-01,2020-03-31,PM-KUSUM,Active,12,
+ENE04,2020-21,2020-04-01,2021-03-31,PM-KUSUM,Active,12,
+ENE04,2021-22,2021-04-01,2022-03-31,PM-KUSUM,Active,12,
+ENE04,2022-23,2022-04-01,2023-03-31,PM-KUSUM,Active,12,
+ENE04,2023-24,2023-04-01,2024-03-31,PM-KUSUM,Active,12,
+ENE04,2024-25,2024-04-01,2025-03-31,PM-KUSUM,Active,12,
+ENE04,2025-26,2025-04-01,2026-03-31,PM-KUSUM,Active,12,
+TOU01,2016-17,2016-04-01,2017-03-31,Tourist visits,Active,12,Some districts send calendar-year figures
+TOU01,2017-18,2017-04-01,2018-03-31,Tourist visits,Active,12,Some districts send calendar-year figures
+TOU01,2018-19,2018-04-01,2019-03-31,Tourist visits,Active,12,Some districts send calendar-year figures
+TOU01,2019-20,2019-04-01,2020-03-31,Tourist visits,Active,12,Some districts send calendar-year figures
+TOU01,2020-21,2020-04-01,2021-03-31,Tourist visits,Active,12,Some districts send calendar-year figures
+TOU01,2021-22,2021-04-01,2022-03-31,Tourist visits,Active,12,Some districts send calendar-year figures
+TOU01,2022-23,2022-04-01,2023-03-31,Tourist visits,Active,12,Some districts send calendar-year figures
+TOU01,2023-24,2023-04-01,2024-03-31,Tourist visits,Active,12,Some districts send calendar-year figures
+TOU01,2024-25,2024-04-01,2025-03-31,Tourist visits,Active,12,Some districts send calendar-year figures
+TOU01,2025-26,2025-04-01,2026-03-31,Tourist visits,Active,12,Some districts send calendar-year figures
+TOU02,2016-17,2016-04-01,2017-03-31,Odisha Tourism Policy 2016,Active,12,
+TOU02,2017-18,2017-04-01,2018-03-31,Odisha Tourism Policy 2016,Active,12,
+TOU02,2018-19,2018-04-01,2019-03-31,Odisha Tourism Policy 2016,Active,12,
+TOU02,2019-20,2019-04-01,2020-03-31,Odisha Tourism Policy 2016,Active,12,
+TOU02,2020-21,2020-04-01,2021-03-31,Odisha Tourism Policy 2016,Active,12,
+TOU02,2021-22,2021-04-01,2022-03-31,Odisha Tourism Policy 2016,Active,12,
+TOU02,2022-23,2022-04-01,2023-03-31,Odisha Tourism Policy 2016 / 2022 (new policy Dec 2022),Transition,12,Two policies in one year
+TOU02,2023-24,2023-04-01,2024-03-31,Odisha Tourism Policy 2022,Active,12,
+TOU02,2024-25,2024-04-01,2025-03-31,Odisha Tourism Policy 2022,Active,12,
+TOU02,2025-26,2025-04-01,2026-03-31,Odisha Tourism Policy 2022 (Amendment 2026 from Jan 2026),Active (amended),12,
+TOU03,2016-17,2016-04-01,2017-03-31,Hotel rooms,Active,12,
+TOU03,2017-18,2017-04-01,2018-03-31,Hotel rooms,Active,12,
+TOU03,2018-19,2018-04-01,2019-03-31,Hotel rooms,Active,12,
+TOU03,2019-20,2019-04-01,2020-03-31,Hotel rooms,Active,12,
+TOU03,2020-21,2020-04-01,2021-03-31,Hotel rooms,Active,12,
+TOU03,2021-22,2021-04-01,2022-03-31,Hotel rooms,Active,12,
+TOU03,2022-23,2022-04-01,2023-03-31,Hotel rooms,Active,12,
+TOU03,2023-24,2023-04-01,2024-03-31,Hotel rooms,Active,12,
+TOU03,2024-25,2024-04-01,2025-03-31,Hotel rooms,Active,12,
+TOU03,2025-26,2025-04-01,2026-03-31,Hotel rooms,Active,12,

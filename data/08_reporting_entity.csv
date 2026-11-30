@@ -1,0 +1,11 @@
+entity,entity_type,valid_from,valid_to,successor,source
+CESU,DISCOM,1999 (approx.),2020-05-31,TPCODL,Tata Power press releases / trade press
+TPCODL,DISCOM (Tata Power 51% : GoO 49%),2020-06-01,,,Tata Power press releases / trade press
+WESCO,DISCOM,1999 (approx.),2020-12-31,TPWODL,Tata Power press releases / trade press
+TPWODL,DISCOM (Tata Power 51% : GoO 49%),2021-01-01,,,Tata Power press releases / trade press
+SOUTHCO,DISCOM,1999 (approx.),2020-12-31,TPSODL,Tata Power press releases / trade press
+TPSODL,DISCOM (Tata Power 51% : GoO 49%),2021-01-01,,,Tata Power press releases / trade press
+NESCO,DISCOM,1999 (approx.),2021-03-31,TPNODL,Tata Power press releases / trade press
+TPNODL,DISCOM (Tata Power 51% : GoO 49%),2021-04-01,,,Tata Power press releases / trade press
+PHEO,Urban water operator,,,,H&UD Activity Report 2025-26: 86 of 115 ULBs
+WATCO,Urban water operator,,,,H&UD Activity Report 2025-26: 29 of 115 ULBs
