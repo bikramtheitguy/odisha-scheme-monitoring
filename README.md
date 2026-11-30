@@ -1,4 +1,6 @@
-# Odisha Scheme Monitoring: a practice project (SQL Server + Power BI)
+# Multi-department Scheme Monitoring: an independent practice build of an integrated statistics pipeline
+
+*Simulated data · SQL Server · Python · Power BI*
 
 > **Disclaimer.** This is an independent learning and portfolio project. **Every number, date, ID and beneficiary record in it is simulated.** Geography names and scheme names, dates and status are real and come from the public sources listed below. No confidential or personal data is used. The project is **not affiliated with, endorsed by or produced for** the Government of Odisha, the Directorate of Economics & Statistics (DE&S), the World Bank or any consulting firm. Do not quote any figure from this repository as official data.
 
