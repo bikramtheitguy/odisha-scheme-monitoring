@@ -35,6 +35,10 @@
 *.ldf
 *.ndf
 
+# TDE certificate and private-key backups: never in Git
+*.cer
+*.pvk
+
 # --- Python -------------------------------------------------------------------
 __pycache__/
 *.py[cod]
